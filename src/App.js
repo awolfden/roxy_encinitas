@@ -1,59 +1,47 @@
-import React, { Component } from "react";
-import "./App.css";
-import Navigation from "./Navigation/Navigation";
-import Home from "./Home/Home";
-import OpenForMusic from "./OpenForMusic/OpenForMusic";
-import Calendars from "./Calendars/Calendars";
-import FoodMenu from "./FoodMenu/FoodMenu";
-import Contact from "./Contact/Contact";
-import Admin from "./Admin/Admin";
+import React, { useCallback, useState } from 'react';
+import './styles/fonts.css';
+import './styles/site.css';
+import Admin from './Admin/Admin';
+import Masthead, { Dock } from './Masthead/Masthead';
+import NowPlaying from './NowPlaying/NowPlaying';
+import WeekBill from './WeekBill/WeekBill';
+import EventDialog from './WeekBill/EventDialog';
+import BillOfFare from './BillOfFare/BillOfFare';
+import Visit from './Visit/Visit';
+import GiftCard from './GiftCard/GiftCard';
+import LastCall from './LastCall/LastCall';
+import { useCalendarEvents } from './hooks/useCalendarEvents';
+import { useNow } from './lib/time';
 
-import Loader from "./Loader/Loader";
-import EmailCapture from "./EmailCapture/EmailCapture";
-import GiftCard from "./GiftCard/GiftCard";
+function Site() {
+  const now = useNow();
+  const { events, status, reload } = useCalendarEvents();
+  const [openEvent, setOpenEvent] = useState(null);
+  const closeEvent = useCallback(() => setOpenEvent(null), []);
 
-class App extends Component {
-  constructor() {
-    super();
-    this.state = {
-      showLoader: true,
-    };
-  }
-
-  componentDidMount = () => {
-    setTimeout(() => {
-      this.setState({
-        showLoader: false,
-      });
-    }, 2000);
-  };
-
-  render() {
-    // Simple admin route detection
-    const isAdminRoute = window.location.pathname === "/admin";
-
-    if (isAdminRoute) {
-      return <Admin />;
-    }
-
-    return (
-      <div className="App">
-        {this.state.showLoader ? <Loader /> : null}
-        {this.state.showLoader ? null : <Navigation />}
-        {this.state.showLoader ? null : <Home />}
-        {this.state.showLoader ? null : <OpenForMusic />}
-        {this.state.showLoader ? null : <GiftCard />}
-        {this.state.showLoader ? null : <Calendars />}
-        {this.state.showLoader ? null : <Navigation />}
-        {this.state.showLoader ? null : <FoodMenu />}
-        {this.state.showLoader ? null : <Contact />}
-        {/* {this.state.showLoader ? null : <InstagramFeed/>} */}
-        {this.state.showLoader ? null : <EmailCapture />}
-      </div>
-    );
-  }
+  return (
+    <div className="site">
+      <a className="skip-link" href="#tonight">
+        Skip to tonight's bill
+      </a>
+      <Masthead now={now} />
+      <main>
+        <NowPlaying now={now} events={events} calendarStatus={status} onOpenEvent={setOpenEvent} />
+        <WeekBill now={now} events={events} status={status} reload={reload} onOpenEvent={setOpenEvent} />
+        <BillOfFare />
+        <Visit now={now} />
+        <GiftCard />
+      </main>
+      <LastCall />
+      <Dock />
+      <EventDialog event={openEvent} onClose={closeEvent} />
+    </div>
+  );
 }
 
-export default App;
+export default function App() {
+  if (window.location.pathname === '/admin') return <Admin />;
+  return <Site />;
+}
 
-//Designed and Coded by Adam Wolfman, adamwolfman.com
+// Designed and coded by Adam Wolfman, adamwolfman.com

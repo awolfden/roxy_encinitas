@@ -1,0 +1,409 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-11-30T05:50:30+00:00",
+  "title": "Design System: The Roxy Encinitas",
+  "extensions": {
+    "colorMeta": {
+      "red": {
+        "role": "primary",
+        "displayName": "Printer's Red",
+        "canonical": "#a12f1b",
+        "tonalRamp": [
+          "#2d0d07",
+          "#4e170d",
+          "#6f2012",
+          "#902a18",
+          "#ac4938",
+          "#c37d71",
+          "#dab1aa",
+          "#f1e5e3"
+        ]
+      },
+      "red-deep": {
+        "role": "primary",
+        "displayName": "Oxide Red",
+        "canonical": "#86240f",
+        "tonalRamp": [
+          "#250a04",
+          "#411107",
+          "#5c190a",
+          "#78200d",
+          "#953f2d",
+          "#b37669",
+          "#d0ada6",
+          "#eee4e2"
+        ]
+      },
+      "on-red": {
+        "role": "primary",
+        "displayName": "Red-Page Cream",
+        "canonical": "#f6eedc",
+        "tonalRamp": [
+          "#44423d",
+          "#77736a",
+          "#aaa498",
+          "#ddd5c5",
+          "#f6efe0",
+          "#f7f2e8",
+          "#f8f5ef",
+          "#f9f8f7"
+        ]
+      },
+      "paper": {
+        "role": "neutral",
+        "displayName": "Newsprint",
+        "canonical": "#e9dfc8",
+        "tonalRamp": [
+          "#413e38",
+          "#716c61",
+          "#a19a8a",
+          "#d1c8b3",
+          "#ebe2ce",
+          "#efe9db",
+          "#f4f0e8",
+          "#f8f7f5"
+        ]
+      },
+      "paper-light": {
+        "role": "neutral",
+        "displayName": "Fresh Sheet",
+        "canonical": "#f4ecd9",
+        "tonalRamp": [
+          "#44423c",
+          "#767369",
+          "#a9a396",
+          "#dbd4c3",
+          "#f5eedd",
+          "#f6f1e5",
+          "#f8f5ee",
+          "#f9f8f6"
+        ]
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Gravure Brown",
+        "canonical": "#3a2316",
+        "tonalRamp": [
+          "#100906",
+          "#1c100b",
+          "#28180f",
+          "#341f14",
+          "#533f33",
+          "#84766e",
+          "#b5ada8",
+          "#e6e4e3"
+        ]
+      },
+      "ink-deep": {
+        "role": "neutral",
+        "displayName": "Deep Gravure",
+        "canonical": "#1f140d",
+        "tonalRamp": [
+          "#080503",
+          "#0f0906",
+          "#150e09",
+          "#1c120c",
+          "#3b322b",
+          "#736d68",
+          "#aca8a5",
+          "#e4e3e2"
+        ]
+      },
+      "ink-soft": {
+        "role": "neutral",
+        "displayName": "Soft Ink",
+        "canonical": "#654a37",
+        "tonalRamp": [
+          "#1c140f",
+          "#31231a",
+          "#463326",
+          "#5b4231",
+          "#786150",
+          "#9e8e82",
+          "#c5bbb4",
+          "#ebe8e6"
+        ]
+      },
+      "faded": {
+        "role": "neutral",
+        "displayName": "Faded Ink",
+        "canonical": "#6f5b49",
+        "tonalRamp": [
+          "#1f1914",
+          "#362c23",
+          "#4d3f32",
+          "#645241",
+          "#816f60",
+          "#a5988d",
+          "#c8c1bb",
+          "#eceae8"
+        ]
+      },
+      "on-ink": {
+        "role": "neutral",
+        "displayName": "Cream on Ink",
+        "canonical": "#e9dfc8",
+        "tonalRamp": [
+          "#413e38",
+          "#716c61",
+          "#a19a8a",
+          "#d1c8b3",
+          "#ebe2ce",
+          "#efe9db",
+          "#f4f0e8",
+          "#f8f7f5"
+        ]
+      },
+      "on-ink-soft": {
+        "role": "neutral",
+        "displayName": "Tan on Ink",
+        "canonical": "#cdbd9c",
+        "tonalRamp": [
+          "#39342b",
+          "#635b4b",
+          "#8e826c",
+          "#b8a98c",
+          "#d3c5a8",
+          "#ded4c0",
+          "#eae4d8",
+          "#f5f3f0"
+        ]
+      },
+      "rule": {
+        "role": "neutral",
+        "displayName": "Hairline",
+        "canonical": "rgba(58, 35, 22, 0.22)",
+        "tonalRamp": [
+          "#100906",
+          "#1c100b",
+          "#28180f",
+          "#341f14",
+          "#533f33",
+          "#84766e",
+          "#b5ada8",
+          "#e6e4e3"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "The single front-page headline."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Section heads, 48 to 96px."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Act names, menu tabs, day heads, subheads."
+      },
+      "nav": {
+        "displayName": "Nav",
+        "purpose": "Section index, index Reserve, phone dock."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Running text and the two-column deck."
+      },
+      "caption": {
+        "displayName": "Caption",
+        "purpose": "Italic asides: captions, descriptions, empty states (italic in use)."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Uppercase tracked small print: buttons, dateline, slugs, times."
+      }
+    },
+    "shadows": [
+      {
+        "name": "sheet-lift",
+        "value": "0 18px 40px -24px rgba(31, 20, 13, 0.6)",
+        "purpose": "Mounted menu sheet."
+      },
+      {
+        "name": "seal-press",
+        "value": "0 10px 24px -14px rgba(31, 20, 13, 0.8)",
+        "purpose": "Restaurant Guru seal on the plate."
+      },
+      {
+        "name": "dialog",
+        "value": "0 24px 60px -24px rgba(0, 0, 0, 0.6)",
+        "purpose": "Event dialog over a 62% ink-deep backdrop."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease-out",
+        "value": "cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "All state transitions (0.2s on buttons, 0.4s on the seal)."
+      },
+      {
+        "name": "on-air",
+        "value": "2.4s ease-out infinite ring pulse",
+        "purpose": "Open-now status dot; disabled under reduced motion."
+      },
+      {
+        "name": "dialog-in",
+        "value": "0.35s translateY(12px) fade",
+        "purpose": "Event dialog entrance; disabled under reduced motion."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "tablet",
+        "value": "1080px"
+      },
+      {
+        "name": "phone",
+        "value": "820px"
+      }
+    ],
+    "textures": [
+      {
+        "name": "page-halftone",
+        "value": "radial-gradient(rgba(58, 35, 22, 0.07) 1px, transparent 1.2px) 0 0 / 5px 5px",
+        "purpose": "Whole-page newsprint screen."
+      },
+      {
+        "name": "plate-screen",
+        "value": "radial-gradient(rgba(0, 0, 0, 0.14) 1px, transparent 1.4px) 0 0 / 3px 3px",
+        "purpose": "Gravure screen over the lead photograph."
+      },
+      {
+        "name": "plate-tone",
+        "value": "grayscale(1) sepia(0.75) contrast(1.15) brightness(0.92)",
+        "purpose": "Sepia filter for photographs."
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Outline Button",
+      "kind": "button",
+      "refersTo": "button-outline",
+      "description": "Default printed button; Directions, Full size.",
+      "html": "<a class=\"ds-btn ds-btn-outline\" href=\"#\">Directions</a>",
+      "css": ":host{--paper:#e9dfc8;--paper-light:#f4ecd9;--ink:#3a2316;--ink-deep:#1f140d;--ink-soft:#654a37;--faded:#6f5b49;--red:#a12f1b;--red-deep:#86240f;--on-red:#f6eedc;--on-ink:#e9dfc8;--on-ink-soft:#cdbd9c;--rule:rgba(58,35,22,0.22);--display:\"League Gothic\",\"Libre Franklin\",sans-serif;--text:\"Old Standard TT\",Georgia,serif;--label:\"Libre Franklin\",\"Helvetica Neue\",sans-serif;--ease-out:cubic-bezier(0.16,1,0.3,1);} .ds-btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:12px 22px;font:800 13px/1.15 var(--label);letter-spacing:0.16em;text-transform:uppercase;text-decoration:none;border:2px solid var(--ink);border-radius:0;cursor:pointer;transition:background-color .2s var(--ease-out),color .2s var(--ease-out),border-color .2s var(--ease-out);} .ds-btn:focus-visible{outline:2px solid var(--red);outline-offset:3px;} .ds-btn-outline{background:transparent;color:var(--ink);} .ds-btn-outline:hover{background:var(--ink);color:var(--paper);}"
+    },
+    {
+      "name": "Solid Button",
+      "kind": "button",
+      "refersTo": "button-solid",
+      "description": "Secondary commitment; Download, Buy a gift card.",
+      "html": "<a class=\"ds-btn ds-btn-solid\" href=\"#\">Buy a gift card</a>",
+      "css": ":host{--paper:#e9dfc8;--paper-light:#f4ecd9;--ink:#3a2316;--ink-deep:#1f140d;--ink-soft:#654a37;--faded:#6f5b49;--red:#a12f1b;--red-deep:#86240f;--on-red:#f6eedc;--on-ink:#e9dfc8;--on-ink-soft:#cdbd9c;--rule:rgba(58,35,22,0.22);--display:\"League Gothic\",\"Libre Franklin\",sans-serif;--text:\"Old Standard TT\",Georgia,serif;--label:\"Libre Franklin\",\"Helvetica Neue\",sans-serif;--ease-out:cubic-bezier(0.16,1,0.3,1);} .ds-btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:12px 22px;font:800 13px/1.15 var(--label);letter-spacing:0.16em;text-transform:uppercase;text-decoration:none;border:2px solid var(--ink);border-radius:0;cursor:pointer;transition:background-color .2s var(--ease-out),color .2s var(--ease-out),border-color .2s var(--ease-out);} .ds-btn:focus-visible{outline:2px solid var(--red);outline-offset:3px;} .ds-btn-solid{background:var(--ink);color:var(--paper);} .ds-btn-solid:hover{background:var(--ink-deep);border-color:var(--ink-deep);}"
+    },
+    {
+      "name": "Red Button",
+      "kind": "button",
+      "refersTo": "button-red",
+      "description": "Reserve and Get tickets only.",
+      "html": "<a class=\"ds-btn ds-btn-red\" href=\"#\">Reserve on OpenTable</a>",
+      "css": ":host{--paper:#e9dfc8;--paper-light:#f4ecd9;--ink:#3a2316;--ink-deep:#1f140d;--ink-soft:#654a37;--faded:#6f5b49;--red:#a12f1b;--red-deep:#86240f;--on-red:#f6eedc;--on-ink:#e9dfc8;--on-ink-soft:#cdbd9c;--rule:rgba(58,35,22,0.22);--display:\"League Gothic\",\"Libre Franklin\",sans-serif;--text:\"Old Standard TT\",Georgia,serif;--label:\"Libre Franklin\",\"Helvetica Neue\",sans-serif;--ease-out:cubic-bezier(0.16,1,0.3,1);} .ds-btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:12px 22px;font:800 13px/1.15 var(--label);letter-spacing:0.16em;text-transform:uppercase;text-decoration:none;border:2px solid var(--ink);border-radius:0;cursor:pointer;transition:background-color .2s var(--ease-out),color .2s var(--ease-out),border-color .2s var(--ease-out);} .ds-btn:focus-visible{outline:2px solid var(--red);outline-offset:3px;} .ds-btn-red{background:var(--red);border-color:var(--red);color:var(--on-red);} .ds-btn-red:hover{background:var(--red-deep);border-color:var(--red-deep);}"
+    },
+    {
+      "name": "Section Index",
+      "kind": "nav",
+      "refersTo": "nav",
+      "description": "Sticky ruled index of departments with the red Reserve slug.",
+      "html": "<nav class=\"ds-index\"><ul><li><a href=\"#\">Tonight</a></li><li><a href=\"#\">Music</a></li><li><a href=\"#\">Menu</a></li><li><a href=\"#\">Visit</a></li></ul><a class=\"ds-index-reserve\" href=\"#\">Reserve a table</a></nav>",
+      "css": ":host{--paper:#e9dfc8;--paper-light:#f4ecd9;--ink:#3a2316;--ink-deep:#1f140d;--ink-soft:#654a37;--faded:#6f5b49;--red:#a12f1b;--red-deep:#86240f;--on-red:#f6eedc;--on-ink:#e9dfc8;--on-ink-soft:#cdbd9c;--rule:rgba(58,35,22,0.22);--display:\"League Gothic\",\"Libre Franklin\",sans-serif;--text:\"Old Standard TT\",Georgia,serif;--label:\"Libre Franklin\",\"Helvetica Neue\",sans-serif;--ease-out:cubic-bezier(0.16,1,0.3,1);} .ds-index{display:flex;align-items:center;justify-content:space-between;gap:24px;padding:10px 0;border-bottom:3px solid var(--ink);background:var(--paper);color:var(--ink);} .ds-index ul{list-style:none;display:flex;gap:34px;margin:0;padding:0;} .ds-index a{color:inherit;font:400 26px/1 var(--display);letter-spacing:0.04em;text-transform:uppercase;text-decoration:none;} .ds-index a:hover{color:var(--red);} .ds-index a:focus-visible{outline:2px solid var(--red);outline-offset:3px;} .ds-index .ds-index-reserve{background:var(--red);color:var(--on-red);border:2px solid var(--red);padding:10px 24px;font-size:24px;} .ds-index .ds-index-reserve:hover{background:var(--red-deep);border-color:var(--red-deep);color:var(--on-red);}"
+    },
+    {
+      "name": "Bill Act Row",
+      "kind": "custom",
+      "refersTo": "slug-on-stage",
+      "description": "One act in the Now Playing column, with the red On stage now slug when live.",
+      "html": "<ol class=\"ds-acts\"><li class=\"ds-act\"><time>7:00</time><div><h3>The Coast Hwy Trio</h3><span class=\"ds-slug\">On stage now</span><p>Jazz standards and swing.</p></div></li><li class=\"ds-act\"><time>9:30</time><div><h3>Late Set Band</h3><span class=\"ds-set\">Late set</span></div></li></ol>",
+      "css": ":host{--paper:#e9dfc8;--paper-light:#f4ecd9;--ink:#3a2316;--ink-deep:#1f140d;--ink-soft:#654a37;--faded:#6f5b49;--red:#a12f1b;--red-deep:#86240f;--on-red:#f6eedc;--on-ink:#e9dfc8;--on-ink-soft:#cdbd9c;--rule:rgba(58,35,22,0.22);--display:\"League Gothic\",\"Libre Franklin\",sans-serif;--text:\"Old Standard TT\",Georgia,serif;--label:\"Libre Franklin\",\"Helvetica Neue\",sans-serif;--ease-out:cubic-bezier(0.16,1,0.3,1);} .ds-acts{list-style:none;margin:0;padding:0;background:var(--paper);color:var(--ink);} .ds-act{display:grid;grid-template-columns:78px 1fr;gap:4px 14px;padding:16px 0;border-bottom:1px solid var(--rule);} .ds-act time{font:400 26px/1 var(--display);letter-spacing:0.02em;} .ds-act h3{margin:0;font:400 34px/0.95 var(--display);text-transform:uppercase;cursor:pointer;} .ds-act h3:hover{color:var(--red);} .ds-act p{margin:4px 0 0;font:italic 400 16px/1.35 var(--text);color:var(--ink-soft);} .ds-slug{display:inline-block;margin-top:6px;padding:6px 8px;background:var(--red);color:var(--on-red);font:800 11px/1 var(--label);letter-spacing:0.18em;text-transform:uppercase;} .ds-set{display:inline-block;margin-top:6px;color:var(--ink-soft);font:800 11px/1 var(--label);letter-spacing:0.18em;text-transform:uppercase;}"
+    },
+    {
+      "name": "Gift Classified",
+      "kind": "card",
+      "refersTo": "classified",
+      "description": "Double-ruled boxed notice; the only container-like block on the page.",
+      "html": "<section class=\"ds-classified\"><div><h2>Give the gift of a night out</h2><p>Good for dinner, drinks and a seat by the band.</p></div><a class=\"ds-classified-btn\" href=\"#\">Buy a gift card</a></section>",
+      "css": ":host{--paper:#e9dfc8;--paper-light:#f4ecd9;--ink:#3a2316;--ink-deep:#1f140d;--ink-soft:#654a37;--faded:#6f5b49;--red:#a12f1b;--red-deep:#86240f;--on-red:#f6eedc;--on-ink:#e9dfc8;--on-ink-soft:#cdbd9c;--rule:rgba(58,35,22,0.22);--display:\"League Gothic\",\"Libre Franklin\",sans-serif;--text:\"Old Standard TT\",Georgia,serif;--label:\"Libre Franklin\",\"Helvetica Neue\",sans-serif;--ease-out:cubic-bezier(0.16,1,0.3,1);} .ds-classified{display:grid;grid-template-columns:1fr auto;align-items:center;gap:28px;padding:24px 28px;border:3px double var(--ink);background:var(--paper);color:var(--ink);font:400 18px/1.55 var(--text);} .ds-classified h2{margin:0;font:400 52px/0.9 var(--display);text-transform:uppercase;} .ds-classified p{margin:6px 0 0;font-style:italic;} .ds-classified-btn{display:inline-flex;align-items:center;min-height:48px;padding:12px 22px;background:var(--ink);color:var(--paper);border:2px solid var(--ink);font:800 13px/1.15 var(--label);letter-spacing:0.16em;text-transform:uppercase;text-decoration:none;transition:background-color .2s var(--ease-out);} .ds-classified-btn:hover{background:var(--ink-deep);} .ds-classified-btn:focus-visible{outline:2px solid var(--red);outline-offset:3px;}"
+    },
+    {
+      "name": "Signup Field",
+      "kind": "input",
+      "refersTo": "ink-band",
+      "description": "Joined fields and Join button on the ink band.",
+      "html": "<form class=\"ds-signup\"><input placeholder=\"First name\"><input type=\"email\" placeholder=\"you@email.com\"><button type=\"button\">Join</button></form>",
+      "css": ":host{--paper:#e9dfc8;--paper-light:#f4ecd9;--ink:#3a2316;--ink-deep:#1f140d;--ink-soft:#654a37;--faded:#6f5b49;--red:#a12f1b;--red-deep:#86240f;--on-red:#f6eedc;--on-ink:#e9dfc8;--on-ink-soft:#cdbd9c;--rule:rgba(58,35,22,0.22);--display:\"League Gothic\",\"Libre Franklin\",sans-serif;--text:\"Old Standard TT\",Georgia,serif;--label:\"Libre Franklin\",\"Helvetica Neue\",sans-serif;--ease-out:cubic-bezier(0.16,1,0.3,1);} .ds-signup{display:flex;flex-wrap:wrap;border:2px solid var(--on-ink-soft);background:var(--ink-deep);} .ds-signup input{flex:1 1 140px;min-height:48px;padding:12px 14px;border:0;border-right:1px solid rgba(205,189,156,0.4);background:none;color:var(--paper);font:400 17px var(--text);} .ds-signup input::placeholder{color:#a8977a;} .ds-signup input:focus-visible{outline:2px solid var(--on-ink-soft);outline-offset:-2px;} .ds-signup button{min-height:48px;padding:0 20px;border:0;cursor:pointer;background:var(--on-ink-soft);color:var(--ink-deep);font:800 12px var(--label);letter-spacing:0.16em;text-transform:uppercase;} .ds-signup button:hover{background:var(--on-ink);} .ds-signup button:focus-visible{outline:2px solid var(--on-ink);outline-offset:2px;}"
+    },
+    {
+      "name": "Menu Tabs",
+      "kind": "chip",
+      "refersTo": "menu-sheet",
+      "description": "Stacked Gothic tab list; selected turns red with a dot.",
+      "html": "<div class=\"ds-tabs\" role=\"tablist\"><button aria-selected=\"true\">Dinner</button><button aria-selected=\"false\">Brunch <span>Sat &amp; Sun</span></button><button aria-selected=\"false\">Drinks</button></div>",
+      "css": ":host{--paper:#e9dfc8;--paper-light:#f4ecd9;--ink:#3a2316;--ink-deep:#1f140d;--ink-soft:#654a37;--faded:#6f5b49;--red:#a12f1b;--red-deep:#86240f;--on-red:#f6eedc;--on-ink:#e9dfc8;--on-ink-soft:#cdbd9c;--rule:rgba(58,35,22,0.22);--display:\"League Gothic\",\"Libre Franklin\",sans-serif;--text:\"Old Standard TT\",Georgia,serif;--label:\"Libre Franklin\",\"Helvetica Neue\",sans-serif;--ease-out:cubic-bezier(0.16,1,0.3,1);} .ds-tabs{display:flex;flex-direction:column;border-top:3px solid var(--ink);background:var(--paper);} .ds-tabs button{display:flex;justify-content:space-between;align-items:center;gap:12px;width:100%;padding:12px 0;border:0;border-bottom:1px solid var(--rule);background:none;color:var(--ink);cursor:pointer;text-align:left;font:400 32px/1 var(--display);text-transform:uppercase;} .ds-tabs button span{color:var(--faded);font:700 11px var(--label);letter-spacing:0.14em;} .ds-tabs button:hover,.ds-tabs button[aria-selected=true]{color:var(--red);} .ds-tabs button[aria-selected=true]::after{content:\"\";width:12px;height:12px;border-radius:50%;background:var(--red);} .ds-tabs button:focus-visible{outline:2px solid var(--red);outline-offset:3px;}"
+    },
+    {
+      "name": "Phone Dock",
+      "kind": "nav",
+      "refersTo": "dock",
+      "description": "Fixed bottom dock on phone; Reserve slot filled red.",
+      "html": "<nav class=\"ds-dock\"><a href=\"#\">Tonight</a><a href=\"#\">Menu</a><a href=\"#\">Map</a><a class=\"ds-dock-reserve\" href=\"#\">Reserve</a></nav>",
+      "css": ":host{--paper:#e9dfc8;--paper-light:#f4ecd9;--ink:#3a2316;--ink-deep:#1f140d;--ink-soft:#654a37;--faded:#6f5b49;--red:#a12f1b;--red-deep:#86240f;--on-red:#f6eedc;--on-ink:#e9dfc8;--on-ink-soft:#cdbd9c;--rule:rgba(58,35,22,0.22);--display:\"League Gothic\",\"Libre Franklin\",sans-serif;--text:\"Old Standard TT\",Georgia,serif;--label:\"Libre Franklin\",\"Helvetica Neue\",sans-serif;--ease-out:cubic-bezier(0.16,1,0.3,1);} .ds-dock{display:grid;grid-template-columns:repeat(4,1fr);background:var(--ink-deep);border-top:2px solid var(--red);} .ds-dock a{padding:14px 0;text-align:center;text-decoration:none;color:var(--paper);font:400 21px/1 var(--display);letter-spacing:0.04em;text-transform:uppercase;} .ds-dock a:hover{color:var(--on-ink-soft);} .ds-dock a:focus-visible{outline:2px solid var(--red);outline-offset:-4px;} .ds-dock .ds-dock-reserve{background:var(--red);color:var(--on-red);} .ds-dock .ds-dock-reserve:hover{background:var(--red-deep);color:var(--on-red);}"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Rotogravure Amusements Page",
+    "overview": "**Creative North Star: \"The Rotogravure Amusements Page\"**\n\nThe site is set as the picture section of a 1920s Sunday paper, printed in one gravure brown on cream newsprint. Every surface is a printed sheet: a fine halftone screen (1px dots on a 5px grid at 7% ink) covers the whole page, photographs are toned to sepia and re-screened, and structure comes from column rules, double rules and heavy underscores rather than boxes, cards or shadows. The lead story is always tonight's bandstand; everything else (the week's bill, the menu sheet, hours, gift cards, last call) runs below it as further departments of the same page.\n\nDensity is newspaper density: tall condensed headlines set tight (line-height 0.82 to 0.95), a serif text face for reading, and small, heavily tracked uppercase labels for metadata. The palette is one ink in three strengths plus a single printer's red. The ink band (deep brown, cream type) is the only inversion and is used for the bulb ROXY marquee and the Last Call footer.\n\nThe system refuses the dark gold-Deco speakeasy page and the pastel restaurant template. The old sage and mauve look is retired.",
+    "keyCharacteristics": [
+      "Gravure-brown ink on halftone-dotted newsprint; no white, no black.",
+      "One red, reserved for action and the live/today state.",
+      "League Gothic heads, Old Standard TT text, Libre Franklin labels.",
+      "Square corners everywhere; circles only for the seal, status dot and selected-tab dot.",
+      "Rules, not containers: 1px column rules, 3px underscores, 5px and 3px double rules.",
+      "Real brand cuts as the only ornament: hero SVG nameplate, inked gramophone cut, bulb ROXY wordmark, Restaurant Guru seal."
+    ],
+    "rules": [
+      {
+        "name": "The One Ink Rule",
+        "body": "Every neutral is the same brown at a different strength. Never introduce a gray, a black or a white; inversions use `ink-deep` and `on-ink`.",
+        "section": "colors"
+      },
+      {
+        "name": "The Printer's Red Rule",
+        "body": "Red marks something you can do or something happening now (Reserve, On stage now, today, selected, focus). It never fills a section background and never colors a headline that is not live.",
+        "section": "colors"
+      },
+      {
+        "name": "The Gothic Head Rule",
+        "body": "Every heading is League Gothic 400, uppercase, set at or below 0.95 line-height. Weight never changes; size does the work.",
+        "section": "typography"
+      },
+      {
+        "name": "The Italic Aside Rule",
+        "body": "Secondary prose (captions, descriptions, \"nothing listed yet\" states) is Old Standard italic in `ink-soft`, never a smaller sans.",
+        "section": "typography"
+      },
+      {
+        "name": "The Paper-on-Paper Rule",
+        "body": "A shadow means a separate sheet laid on the page, so it is always soft, negative-spread and brown. Buttons, columns and sections never take a shadow.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "Do print everything in the one brown ink at `ink`, `ink-deep`, `ink-soft` or `faded` on `paper`; use `paper-light` only for a lifted sheet.",
+      "Do reserve `red` for Reserve, ticket links, On stage now, today, the selected tab, hover and focus.",
+      "Do set every heading in League Gothic 400 uppercase at 0.95 line-height or tighter.",
+      "Do separate content with rules (1px hairline columns, 3px underscores, double rules for boxed notices) instead of cards.",
+      "Do tone and re-screen any photograph to sepia before it goes on the page, and caption it in italic.",
+      "Do keep corners square and buttons at 48px minimum height with a 2px border."
+    ],
+    "donts": [
+      "Don't use a dark gold-Deco speakeasy treatment or the pastel restaurant template.",
+      "Don't add gray, black or white neutrals; every neutral is the brown ink.",
+      "Don't round corners on buttons, fields, sheets or dialogs.",
+      "Don't fill a section background with red, or use red for decoration on headlines that are not live.",
+      "Don't give buttons, columns or sections a shadow; shadows belong only to a separate sheet laid on the page.",
+      "Don't present stock photography as the room; the plate is captioned as atmosphere, not the venue."
+    ]
+  }
+}
