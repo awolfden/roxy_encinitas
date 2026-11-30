@@ -16,6 +16,7 @@
     "@workos-inc/authkit-react": "^0.10.0",
     "cloudinary": "^2.6.1",
     "http-proxy-middleware": "^0.19.1",
+    "jose": "^5.10.0",
     "lodash": "^4.17.19",
     "lodash.template": "^4.5.0",
     "moment": "^2.24.0",

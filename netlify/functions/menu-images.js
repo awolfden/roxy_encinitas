@@ -1,4 +1,27 @@
 const { getStore } = require("@netlify/blobs");
+const { createRemoteJWKSet, jwtVerify } = require("jose");
+
+// Uploads must come from a signed-in admin: verify the WorkOS AuthKit access
+// token the admin dashboard sends as a Bearer header.
+const WORKOS_CLIENT_ID =
+  process.env.WORKOS_CLIENT_ID || process.env.REACT_APP_WORKOS_CLIENT_ID;
+let jwks = null;
+
+async function isAuthorized(event) {
+  const header = event.headers.authorization || event.headers.Authorization || "";
+  const token = header.replace(/^Bearer\s+/i, "");
+  if (!token || !WORKOS_CLIENT_ID) return false;
+  try {
+    jwks =
+      jwks ||
+      createRemoteJWKSet(new URL(`https://api.workos.com/sso/jwks/${WORKOS_CLIENT_ID}`));
+    await jwtVerify(token, jwks);
+    return true;
+  } catch (error) {
+    console.error("Rejected menu update: invalid access token");
+    return false;
+  }
+}
 
 // Default menu structure
 const defaultMenuData = {
@@ -63,7 +86,7 @@ async function writeMenuData(data) {
 exports.handler = async (event, context) => {
   const headers = {
     "Access-Control-Allow-Origin": "*",
-    "Access-Control-Allow-Headers": "Content-Type",
+    "Access-Control-Allow-Headers": "Content-Type, Authorization",
     "Access-Control-Allow-Methods": "GET, POST, OPTIONS",
   };
 
@@ -85,6 +108,14 @@ exports.handler = async (event, context) => {
     }
 
     if (event.httpMethod === "POST") {
+      if (!(await isAuthorized(event))) {
+        return {
+          statusCode: 401,
+          headers,
+          body: JSON.stringify({ success: false, error: "Sign in to update menus" }),
+        };
+      }
+
       const { section, imageUrl } = JSON.parse(event.body);
 
       // Validate input

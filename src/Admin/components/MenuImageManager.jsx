@@ -1,6 +1,8 @@
 import React, { useState, useRef, useEffect } from 'react';
+import { useAuth } from '../AuthProvider';
 
 const MenuImageManager = () => {
+  const { getAccessToken } = useAuth();
   const [dragActive, setDragActive] = useState(false);
   const [uploading, setUploading] = useState(false);
   const [uploadedImages, setUploadedImages] = useState([]);
@@ -127,10 +129,12 @@ const MenuImageManager = () => {
         ? 'http://localhost:8888/.netlify/functions/menu-images'
         : '/.netlify/functions/menu-images';
       
+      const accessToken = await getAccessToken();
       const response = await fetch(apiUrl, {
         method: 'POST',
         headers: {
           'Content-Type': 'application/json',
+          Authorization: `Bearer ${accessToken}`,
         },
         body: JSON.stringify({
           section: sectionId,
